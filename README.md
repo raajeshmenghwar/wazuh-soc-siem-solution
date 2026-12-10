@@ -4,15 +4,15 @@ A structured, beginner-to-advanced collection of notes, guides, and configuratio
 
 Whether you are a **SOC Analyst**, **SIEM Engineer**, or a **cybersecurity learner**, this repository will guide you step-by-step — from understanding the basics to advanced integrations and configurations.
 
+## 📂 Project Architecture
+
+![Architecture](./assets/Indus-Systems-SIEM-Solution.png)
+
 ## How the Repository is Organized
 
 The repository follows a **logical learning path**:
 
 ![Learning-Path-Repo](./assets/Repo-Structure.png)
-
-## 📂 Project Architecture
-
-![Architecture](./assets/Indus-Systems-SIEM-Solution.png)
 
 * **01: Introduction**
   * [Wazuh Overview](01-introduction/wazuh-overview.md): Introduction to Wazuh, its components, and its role in a SOC.
